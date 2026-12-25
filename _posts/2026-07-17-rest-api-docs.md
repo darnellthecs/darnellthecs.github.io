@@ -5,6 +5,8 @@ categories: [Writing Samples]
 tags: [api, docs as code, rest api, python, swagger, openapi, github, git, json, php]     # TAG names should always be lowercase
 ---
 
+{% include login.md %}
+
 I create and update <a href="https://library.tradingtechnologies.com/apis/tt-rest-api-2-0-uat/api-reference-tt-rest-api-2-0-uat/ttledger-documentation-2/#/default/get_fills" target="_blank" rel="noreferrer">TT REST API documentation</a> by performing the following steps:
 
 **Technologies used:** Docs as Code, Python, Swagger UI/OpenAPI, GitHub, JSON, WordPress
